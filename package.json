@@ -16,9 +16,9 @@
   "devDependencies": {
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "@vitejs/plugin-react": "^4.3.4",
+    "@vitejs/plugin-react": "^6.4.0",
     "typescript": "^5.7.2",
-    "vite": "^7.3.8",
-    "vitest": "^4.1.11"
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   }
 }
